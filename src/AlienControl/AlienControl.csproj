@@ -53,7 +53,7 @@
          review #1 and #7, the exe drops from about 11.6 MB to about 3.7 MB) -->
     <PackageReference Include="System.Management" Version="10.0.13" />
     <!-- ov.15: the overlay window draws with Direct2D + DirectComposition (Vortice, MIT). WPF stays as the fallback. -->
-    <PackageReference Include="Vortice.Direct2D1" Version="3.8.3" />
+    <PackageReference Include="Vortice.Direct2D1" Version="3.9.0" />
     <PackageReference Include="Vortice.Direct3D11" Version="3.8.3" />
     <PackageReference Include="Vortice.DirectComposition" Version="3.8.3" />
   </ItemGroup>
